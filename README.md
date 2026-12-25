@@ -27,5 +27,5 @@
 
 ## Благодарности и лицензии
 * Загрузчик модов: **BepInEx 6** (Unity Doorstop, LGPL-2.1).
-* Плагин перехвата и подмены текста: **OTD_ChineseLocalization** (MIT License) от RandolphVI — https://github.com
+* Плагин перехвата и подмены текста: **OTD_ChineseLocalization** (MIT License) от RandolphVI — [https://github.com](https://github.com/RandolphVI/oftheDevil_Chinese.git)
 * Шрифт: **Play** (SIL Open Font License).
