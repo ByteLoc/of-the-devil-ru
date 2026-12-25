@@ -1,6 +1,6 @@
 # of the Devil — Русификатор (Episodes 0–3)
 
-Автор: **ByteLoc Studio** ([Boosty](https://boosty.to) | [GitHub](https://github.com))
+Автор: **ByteLoc Studio** ([Boosty](https://boosty.to/bytelocstudio) | [GitHub](https://github.com/ByteLoc))
 
 ## О переводе
 Переведены все вышедшие главы киберпанк-детектива **of the Devil**, включая свежевышедший **Episode 3** (сюжет, диалоги, судебные заседания и описания улик).
@@ -10,7 +10,7 @@
 * Системные кнопки меню и настройки оставлены в оригинале, чтобы не ломать родную вёрстку игры. Текстуры не переводились.
 
 ## Установка (Windows)
-1. Скачайте архив `of_the_Devil_RU_Full_Ep0-3.zip` из раздела [Releases](https://github.com).
+1. Скачайте архив `of_the_Devil_RU_Full_Ep0-3.zip` из раздела [Releases]([https://github.com](https://github.com/ByteLoc/of-the-devil-ru/releases/tag/v1.0.0)).
 2. В Steam нажмите правой кнопкой по игре → **Управление → Посмотреть локальные файлы**.
 3. Распакуйте всё содержимое архива в открывшуюся папку (рядом с `of the Devil.exe`).
 4. Запускайте игру как обычно.
@@ -27,5 +27,5 @@
 
 ## Благодарности и лицензии
 * Загрузчик модов: **BepInEx 6** (Unity Doorstop, LGPL-2.1).
-* Плагин перехвата и подмены текста: **OTD_ChineseLocalization** (MIT License) от RandolphVI — [https://github.com](https://github.com/RandolphVI/oftheDevil_Chinese.git)
+* Плагин перехвата и подмены текста: **OTD_ChineseLocalization** (MIT License) от RandolphVI — [GitHub](https://github.com/RandolphVI/oftheDevil_Chinese.git)
 * Шрифт: **Play** (SIL Open Font License).
